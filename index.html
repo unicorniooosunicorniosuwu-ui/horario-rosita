@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Horario Escolar</title>
+  <style>
+    :root{
+      --rosa-oscuro: #ff66b2;
+      --rosa-medio: #ff99cc;
+      --rosa-pastel: #ffb6d9;
+      --fondo: #fff5fa;
+    }
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      background: #ffe6f2;
+      margin: 0;
+      padding: 0;
+    }
+    h1{
+      margin:0;
+      padding:14px 0;
+      text-align:center;
+      background:var(--rosa-oscuro);
+      color:#fff;
+      font-size:22px;
+    }
+    table{
+      width:92%;
+      max-width:1100px;
+      margin:22px auto;
+      border-collapse:collapse;
+      background:#fff;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+      border-radius:8px;
+      overflow:hidden;
+    }
+    th, td{
+      border:1px solid rgba(0,0,0,0.06);
+      padding:12px;
+      text-align:center;
+      vertical-align:middle;
+      font-size:14px;
+    }
+    th{
+      background:var(--rosa-medio);
+      color:#fff;
+      font-weight:700;
+    }
+    tr:nth-child(even):not(.descanso){
+      background:var(--fondo);
+    }
+
+    /* Estilo para ambos descansos (forzado con !important) */
+    tr.descanso,
+    tr.descanso td {
+      background-color: var(--rosa-pastel) !important;
+      color: #fff !important;
+      font-weight:700;
+    }
+
+    /* mejora en móvil */
+    @media (max-width:780px){
+      table{ width:98%; }
+      th,td{ padding:10px; font-size:13px; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Horario Escolar</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>N° / Hora</th>
+        <th>Lunes</th>
+        <th>Martes</th>
+        <th>Miércoles</th>
+        <th>Jueves</th>
+        <th>Viernes</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>1 (6:00 - 7:00)</td>
+        <td>Física</td>
+        <td>Inglés</td>
+        <td>Ética y Valores</td>
+        <td>Física</td>
+        <td>Lengua Castellana</td>
+      </tr>
+
+      <tr>
+        <td>2 (7:00 - 8:00)</td>
+        <td>Sociales</td>
+        <td>Inglés</td>
+        <td>Educación Religiosa</td>
+        <td>Física</td>
+        <td>Lengua Castellana</td>
+      </tr>
+
+      <tr>
+        <td>3 (8:00 - 9:00)</td>
+        <td>Matemáticas</td>
+        <td>Química</td>
+        <td>Educación Física</td>
+        <td>Estadística</td>
+        <td>Inglés</td>
+      </tr>
+
+      <tr>
+        <td>4 (9:00 - 10:00)</td>
+        <td>Matemáticas</td>
+        <td>Química</td>
+        <td>Matemáticas</td>
+        <td>Sociales</td>
+        <td>Inglés</td>
+      </tr>
+
+      <!-- PRIMER DESCANSO: ahora con la clase "descanso" -->
+      <tr class="descanso">
+        <td>(10:00 - 10:30 am)</td>
+        <td colspan="5">DESCANSO</td>
+      </tr>
+
+      <tr>
+        <td>5 (10:30 - 11:30)</td>
+        <td>Lengua Castellana</td>
+        <td>Física</td>
+        <td>Matemáticas</td>
+        <td>Informática</td>
+        <td>Filosofía</td>
+      </tr>
+
+      <tr>
+        <td>6 (11:30 - 12:30)</td>
+        <td>Inglés</td>
+        <td>Física</td>
+        <td>Lengua Castellana</td>
+        <td>Química</td>
+        <td>Filosofía</td>
+      </tr>
+
+      <!-- SEGUNDO DESCANSO: ya tenía clase "descanso" -->
+      <tr class="descanso">
+        <td>(12:30 - 12:45 pm)</td>
+        <td colspan="5">DESCANSO</td>
+      </tr>
+
+      <tr>
+        <td>7 (12:45 - 1:45)</td>
+        <td>Inglés</td>
+        <td>Artística</td>
+        <td>Lengua Castellana</td>
+        <td>Química</td>
+        <td>C. Política y Economía</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
